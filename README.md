@@ -1,77 +1,33 @@
-## Hello, world! 🖖 Hugo here!
+## Olá! Sou o Hugo Legramandi 👋
 
-<div align="center">
+Engenheiro civil. Trabalho para valorizar a engenharia no Brasil, unindo **construção modular**, **ecoturismo** e **tecnologia**.
 
-I am a tech enthusiast with a passion for design and building things currently working in education, engineering and robotics.
+🌐 **Site:** [hugolegramandi.github.io](https://hugolegramandi.github.io/)
 
-I love to travel, learn and share, living life with minimalism and stoicism.
+### O que faço hoje
 
-My goal in life is to help people realize their dreams and projects around the world, contribute to the evolution of our society, and enjoy life, have freedom, speed on the fast lane and enjoy the walk.
-  
-</div>
+- 🏡 **Cofundador da [LIV Eco Habitats](https://www.instagram.com/livecohabitats/)**: clubes e empreendimentos de alto padrão que unem arquitetura, natureza e construção modular.
+- 🏗️ **Chefe de Engenharia na [FIC Capital](https://www.instagram.com/ficcapital/)**: grupo que inclui a legaltech LEGALCERT.
+- 💻 **Fundador da [HucaTech](https://hucatech.netlify.app/)**: sites, marketing e tecnologia para negócios, de Bauru (SP) para clientes no Brasil e nos EUA.
+- ✍️ Escrevo no [Substack](https://substack.com/@legramandi) sobre engenharia de valor, construção modular e IA aplicada à engenharia.
 
-## Languages
-  
- <div align="center">
-  <img align="center" alt="Rafa-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="Rafa-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="Rafa-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img align="center" alt="Rafa-Python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
-</div>
+### Trajetória
 
-## Resume
+- Engenharia Civil, com TCC em construção modular e pós-graduação em Construção Off-site (ITIE).
+- Professor de robótica educacional e técnico da equipe PINGOSTORMS: 1º lugar como solução inovadora na FIRST LEGO League em São Paulo (2020) com o projeto Escoponto, indicado ao Global Innovation Awards.
 
-- 🔭 I’m currently working on off-site construction at Brazil
-- 🌱 I’m currently learning Full Stack Development and Digital Design
-- 👯 I’m looking to collaborate on worldwide projects
-- 🤔 I’m looking for help with focused learning
-- 💬 Ask me about anything, i'll love to share something
-- 📫 How to reach me: hugolegramandi@gmail.com
-- 😄 Pronouns: en (He/him/his) pt-br (Ele/dele) 
-- ⚡ Fun fact: I addicted to coffee
+### Alguns trabalhos da HucaTech
 
-## About me
+[Colégio Politécnico Sapiência](https://cpsapiencia.com.br/) · [Sampaio Concrete](https://sampaio-concrete-orlando.netlify.app/) · [Produtora Le Pieri](https://produtoralepieri.com.br/) · [Pirajuí Magazine](https://pirajuimagazinecalcados.netlify.app/)
 
-I am a tech enthusiast with a passion for design and building things currently working in education, engineering and robotics.
+### Contato
 
-I love to travel, learn and share, living life with minimalism and stoicism.
+<a href="https://wa.me/5514997790770"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"></a>
+<a href="mailto:hugolegramandi@gmail.com"><img src="https://img.shields.io/badge/E--mail-333?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"></a>
+<a href="https://www.linkedin.com/in/hugolegramandi/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="https://www.instagram.com/hugolegramandi/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
+<a href="https://substack.com/@legramandi"><img src="https://img.shields.io/badge/Substack-FF6719?style=for-the-badge&logo=substack&logoColor=white" alt="Substack"></a>
 
-My goal in life is to help people realize their dreams and projects around the world, contribute to the evolution of our society, and enjoy life, have freedom, speed on the fast lane and enjoy the walk. Always keep in mind that happiness is not a destination, it is a journey. It's not tomorrow, it's now. It's not a dependency, it's a decision. It's what you are, not what you have.
+### Contribuições
 
-Professionally I just want to build something that can provide direction for all my goals without taking away from my peace.
-
-I am 24 years old, I have been working for 7 years as an Educational Robotics teacher, where I became the coach of the PINGOSTORMS team, which got national prominence and an award for best innovative solution for cities of the future, among other achievements.
-
-Graduated in Civil Engineering, having developed my TCC in Modular Construction and taking a post-graduate course in Off-site Construction at the ITIE - Institute of Building Industrialization Technologies. Currently working as a consultant for project development and direction aiming at a disruption in Civil Construction.
-
-Having experience with programming and ease of learning new software, I am currently learning Full Stack Development with HTML, CSS and Javascript.
-
-Something interesting to share with me? You can offer me coffee, no sugar please.
-
-## Contact
-  
- <div align="center">
-  <a href="https://www.youtube.com/c/hugolegramandi?sub_confirmation=1" target="_blank"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" target="_blank"></a>
-  <a href="https://instagram.com/hugolegramandi" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
-  <a href = "mailto:hugolegramandi@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-  <a href="https://www.linkedin.com/in/hugolegramandi" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
-  </div>
-  
-## Github Stats
-  
-<div align="center">
-  <a href="https://github.com/hugolegramandi">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=hugolegramandi&show_icons=true&theme=dracula&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hugolegramandi&layout=compact&langs_count=7&theme=dracula"/>
-</div>
-  
-## Commits
- 
-<div align="center">
-  
-  ![Snake animation](https://github.com/hugolegramandi/hugolegramandi/blob/output/github-contribution-grid-snake.svg)
-
-</div> 
-
-
-
+![Animação da cobrinha comendo as contribuições no GitHub](https://raw.githubusercontent.com/hugolegramandi/hugolegramandi/output/github-contribution-grid-snake.svg)
